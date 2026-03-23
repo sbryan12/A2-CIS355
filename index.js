@@ -1,10 +1,13 @@
+//deployment url: https://a2-cis-355.vercel.app/
+
+
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
 
 const server = http.createServer( (req, res) => {
-    // will open the main html page that has all my improved content
+    // will open the main html page that has all my content
     if(req.url ==='/'){
         res.writeHead(200, {'Content-Type': 'text/html'})
 
@@ -15,7 +18,7 @@ const server = http.createServer( (req, res) => {
             }
         );
     }
-    //loads in images
+    //loads in images using fileSystem readFile
     else if(req.url ==='/icon.jpeg'){
         res.writeHead(200, {'Content-Type': 'image/jpeg'})
         
@@ -96,7 +99,7 @@ const server = http.createServer( (req, res) => {
             }
         );
     }
-    // incase a user tries to access a page that does not exist
+    // incase a user tries to access a page that does not exist opens 404 not found page
     else{
          res.writeHead(200, {'Content-Type': 'text/html'})
          fs.readFile( path.join(__dirname, 'public', '404.html'),
@@ -108,5 +111,7 @@ const server = http.createServer( (req, res) => {
     }
 
 });
+
+// for testing in local host
 server.listen(3000, ()=>console.log("server is running"));
 
