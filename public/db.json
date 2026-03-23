@@ -1,0 +1,68 @@
+{
+    "services": [
+        {
+            "id": 1,
+            "service_title": "Resume Building",
+            "price": 115,
+            "discount": false,
+            "duration": 30,
+            "description": "We help tailor your Resume to applications that met your criteria."
+        },
+        {
+            "id": 2,
+            "service_title": "Internship Promotion",
+            "price": 75,
+            "discount": true,
+            "duration": 50,
+            "description": "This will be an on demmand blast that will alert you the second an application is released."
+        },
+        {
+            "id": 3,
+            "service_title": "Internship Tracking",
+            "price": 25,
+            "discount": false,
+            "duration": 100,
+            "description": "This is a spreadsheet like feature that will store all aplications across various sites making it easy to remember what you applied for."
+        },
+        {
+            "id": 4,
+            "service_title": "Resume Promotion",
+            "price": 65,
+            "discount": true,
+            "duration": 50,
+            "description": "This will be a feature that automatically boosts your resumes to reqruiters through us."
+        },
+        {
+            "id": 5,
+            "service_title": "All for One - One Year",
+            "price": 135,
+            "discount": false,
+            "duration": 365,
+            "description": "This will grant you all listed above services for a group rate for 1 year."
+        },
+        {
+            "id": 6,
+            "service_title": "All for One - Two Year",
+            "price": 225,
+            "discount": true,
+            "duration": 730,
+            "description": "This will grant you all listed above services for a group rate for 2 years."
+        },
+        {
+            "id": 7,
+            "service_title": "All for One - Three Year",
+            "price": 355,
+            "discount": true,
+            "duration": 1095,
+            "description": "This will grant you all listed above services for a group rate for 3 years."
+        },
+        {
+            "id": 8,
+            "service_title": "All for One - Lifetime",
+            "price": 600,
+            "discount": true,
+            "duration": null,
+            "description": "This will grant you all listed above services for a group rate for life."
+        }
+    ]
+}
